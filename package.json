@@ -1,0 +1,33 @@
+{
+  "name": "openclaw-code-pipeline",
+  "version": "1.0.0",
+  "description": "Multi-agent code quality pipeline powered by OpenClaw + MiMo",
+  "main": "dist/cli.js",
+  "bin": {
+    "ocp": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "test": "jest --coverage",
+    "lint": "eslint src/",
+    "start": "node dist/cli.js"
+  },
+  "keywords": ["openclaw", "code-quality", "multi-agent", "mimo"],
+  "license": "MIT",
+  "dependencies": {
+    "openclaw": "^1.2.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "cli-table3": "^0.6.3",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.11.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "eslint": "^8.57.0"
+  }
+}
